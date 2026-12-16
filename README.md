@@ -8,7 +8,7 @@ TVBox/影视仓 可用采集订阅。
 ## 订阅链接
 
 - jsDelivr（固定 commit，绕分支缓存，NAS/公网出口实测可拉全）：
-  `https://cdn.jsdelivr.net/gh/baf536/tvbox-sub@074f3e7/sub41.json`
+  `https://cdn.jsdelivr.net/gh/baf536/tvbox-sub@ac5bf1b/sub41.json`
 - raw（部分网络直连不通，备用）：
   `https://raw.githubusercontent.com/baf536/tvbox-sub/main/sub41.json`
 - 内网（NAS 18899）：`http://192.168.3.56:18899/sub41.json`
