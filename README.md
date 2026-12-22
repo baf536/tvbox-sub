@@ -2,7 +2,7 @@
 
 TVBox/影视仓 可用采集订阅。
 
-- sub41.json：17 个现役存活点播采集站（2026-12-16 对齐爱迷茫现役源，NAS 出口 source_check 实测可出片）。站点全为标准苹果 CMS `provide/vod`，不依赖插件 jar，故 `spider` 置空；避免客户端去拉不通的 raw jar 超时。
+- sub41.json：25 个现役存活点播采集站（2026-12-22 对齐爱迷茫现役源，NAS 出口 source_check 实测可出片）。站点全为标准苹果 CMS `provide/vod`，不依赖插件 jar，故 `spider` 置空；避免客户端去拉不通的 raw jar 超时。
 - spider.jar：旧版插件内核，仅局域网/内网备用；公网订阅不引用。
 
 ## 订阅链接
